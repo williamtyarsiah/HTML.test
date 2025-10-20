@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Profile Page</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: arial, sans-serif;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: #335;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+            z-index: 1000;
+        }
+
+        header h1 {
+            font-size: 1.5rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 80px auto 20px;
+            padding: 0 20px;
+        }
+
+        .profile {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 2rem;
+            align-items: start;
+            padding: 2rem;
+            background-color: #f9f9f9;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .profile-picture img {
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+            border-radius: 50%;
+            object-fit: cover;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .bio h2 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .bio p {
+            font-size: 1.8rem;
+            line-height: 1.6;
+            color: #336;
+        }
+
+        @media (max-width: 768px) {
+            .profile {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .profile-picture img {
+                max-width: 200px;
+            }
+            .bio {
+                padding: 0 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+      <h1>My Profile</h1>
+    </header>
+  <div class="container">
+    <div class="profile">
+        <div class="profile-picture">
+            <img src="20250728_102741.jpg" alt="Profile Picture">
+        </div>
+        <div class="bio">
+            <h2>William T. Yarsiah</h2>
+            <p>
+                Hello! I'm William T. Yarsiah, a passionate software developer with over 5 
+                years of experience in building web applications.
+                I specialize in front-end development, with expertise in HTML,
+                CSS, JavaScript, and modern framworks like React.
+                In my free time, I enjoy hiking, reading sci-fi novels, and
+                contributing to open-soure projects.
+                Feel free to connect with me to discuss tech, innovation, or just
+                to share a good book recommendation!
+            </p>
+        </div>
+    </div>
+  </div> 
+</body>
+</html>
